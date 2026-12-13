@@ -1,6 +1,7 @@
-<p align="left">
-  <a href="./README.md"><kbd>English</kbd></a>
-  <a href="./README.fa.md"><kbd><strong>به فارسی</strong></kbd></a>
+<p align="center">
+  <a href="./README.md"><img src="./.github/assets/lang-en.svg" alt="English" height="42"></a>
+  &nbsp;&nbsp;
+  <a href="./README.fa.md"><img src="./.github/assets/lang-fa-active.svg" alt="به فارسی" height="42"></a>
 </p>
 
 <div dir="rtl">
@@ -161,6 +162,6 @@ npx wrangler pages deploy . --project-name mk-edge-tunnel
 
 ## مجوز انتشار
 
-این پروژه تحت مجوز GNU General Public License v3.0 منتشر شده است. متن کامل مجوز در فایل [LICENSE](./LICENSE) موجود است.
+این پروژه تحت مجوز GNU General Public License v2.0 منتشر شده است. متن کامل مجوز در فایل [LICENSE](./LICENSE) موجود است.
 
 </div>

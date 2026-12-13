@@ -1,6 +1,7 @@
-<p align="right">
-  <a href="./README.md"><kbd><strong>English</strong></kbd></a>
-  <a href="./README.fa.md"><kbd>به فارسی</kbd></a>
+<p align="center">
+  <a href="./README.md"><img src="./.github/assets/lang-en-active.svg" alt="English" height="42"></a>
+  &nbsp;&nbsp;
+  <a href="./README.fa.md"><img src="./.github/assets/lang-fa.svg" alt="به فارسی" height="42"></a>
 </p>
 
 # MK-Edge-Tunnel
@@ -135,4 +136,4 @@ From `/admin`, open the version badge in the top bar to compare the running `_wo
 
 ## License
 
-This project is distributed under the GNU General Public License v3.0. See [LICENSE](./LICENSE) for the full text.
+This project is distributed under the GNU General Public License v2.0. See [LICENSE](./LICENSE) for the full text.
