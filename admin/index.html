@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
 <meta content="noindex, nofollow" name="robots"/>
-<title>Omid Edge Panel | Admin Dashboard</title>
+<title>MK Edge Tunnel | Admin Dashboard</title>
 <script data-cfasync="false" src="https://cdn.jsdelivr.net/npm/@keeex/qrcodejs-kx@1.0.2/qrcode.min.js"></script>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -10242,8 +10242,8 @@
 		}
 	</style>
 
-<style id="omid-brand-theme">
-:root { --omid-navy: #090d20; --omid-violet: #8b5cf6; --omid-lilac: #c4b5fd; }
+<style id="mk-brand-theme">
+:root { --mk-navy: #090d20; --mk-violet: #8b5cf6; --mk-lilac: #c4b5fd; }
 html.dark-mode {
   --bg-primary: #0a1026;
   --bg-secondary: rgba(18, 25, 52, .86);
@@ -10306,15 +10306,15 @@ html.dark-mode input:focus,
 html.dark-mode select:focus,
 html.dark-mode textarea:focus { border-color: #a78bfa !important; box-shadow: 0 0 0 3px rgba(139, 92, 246, .16) !important; }
 html.dark-mode .social-link:hover { color: #ddd6fe !important; border-color: rgba(167, 139, 250, .55) !important; box-shadow: 0 8px 24px rgba(124, 58, 237, .22) !important; }
-.omid-brand-meta { margin: -5px 0 0; color: #8b5cf6; font-size: 11px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
-html.dark-mode .omid-brand-meta { color: #c4b5fd; }
-.omid-brand-meta span { padding: 0 4px; color: #818cf8; }
-.omid-brand-footer { max-width: 1100px; margin: 0 auto; padding: 20px 16px 26px; text-align: center; font-size: 12px; line-height: 1.8; color: var(--text-secondary, #a8b5d4); }
-.omid-brand-footer a { color: #a78bfa; text-decoration: none; font-weight: 700; }
-.omid-brand-footer a:hover { color: #ddd6fe; text-decoration: underline; }
+.mk-brand-meta { margin: -5px 0 0; color: #8b5cf6; font-size: 11px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+html.dark-mode .mk-brand-meta { color: #c4b5fd; }
+.mk-brand-meta span { padding: 0 4px; color: #818cf8; }
+.mk-brand-footer { max-width: 1100px; margin: 0 auto; padding: 20px 16px 26px; text-align: center; font-size: 12px; line-height: 1.8; color: var(--text-secondary, #a8b5d4); }
+.mk-brand-footer a { color: #a78bfa; text-decoration: none; font-weight: 700; }
+.mk-brand-footer a:hover { color: #ddd6fe; text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) { html.dark-mode *, html.dark-mode *::before, html.dark-mode *::after { backdrop-filter: none !important; transition-duration: .01ms !important; } }
 </style>
-<style id="omid-finalmask-ui-fixes">
+<style id="mk-finalmask-ui-fixes">
 #finalMaskModule .form-group > .help-text {
   grid-column: 1 / -1;
   width: 100%;
@@ -10327,7 +10327,7 @@ html.dark-mode .omid-brand-meta { color: #c4b5fd; }
 #finalMaskModule .form-group > .help-text { text-align: left; }
 </style>
 
-<style id="omid-dashboard-locale-layout-fixes">
+<style id="mk-dashboard-locale-layout-fixes">
 /* English labels for the request usage and network latency area are set in JS. */
 
 /* Keep latency labels and measured values in separate, responsive flex columns. */
@@ -10448,7 +10448,7 @@ html.dark-mode .omid-brand-meta { color: #c4b5fd; }
   .latency-card-region { font-size: 9px; letter-spacing: 0; }
 }
 </style>
-<style id="omid-arctic-mint-light-theme">
+<style id="mk-arctic-mint-light-theme">
 /* Arctic Mint light theme: deliberately scoped away from html.dark-mode. */
 html:not(.dark-mode) {
   color-scheme: light;
@@ -10532,8 +10532,8 @@ html:not(.dark-mode) .page-title {
   -webkit-text-fill-color: transparent !important;
   color: transparent !important;
 }
-html:not(.dark-mode) .omid-brand-meta { color: #397b77 !important; }
-html:not(.dark-mode) .omid-brand-meta span { color: #0e9fa6 !important; }
+html:not(.dark-mode) .mk-brand-meta { color: #397b77 !important; }
+html:not(.dark-mode) .mk-brand-meta span { color: #0e9fa6 !important; }
 html:not(.dark-mode) .module-title,
 html:not(.dark-mode) .network-card-title,
 html:not(.dark-mode) .form-group label,
@@ -10666,8 +10666,8 @@ html:not(.dark-mode) ::-webkit-scrollbar-track { background: rgba(215,237,231,.4
 </style>
 <link rel="icon" type="image/svg+xml" sizes="any" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KPGRlZnM+CiA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzE1MTMzMSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA4MGQyMCIvPjwvbGluZWFyR3JhZGllbnQ+CiA8bGluZWFyR3JhZGllbnQgaWQ9Im5lb24iIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjYmI2M2ZmIi8+PHN0b3Agb2Zmc2V0PSIuNTIiIHN0b3AtY29sb3I9IiM2ZDc0ZmYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0NWU5ZjciLz48L2xpbmVhckdyYWRpZW50Pgo8L2RlZnM+CjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcng9IjE3IiBmaWxsPSJ1cmwoI2JnKSIgc3Ryb2tlPSJ1cmwoI25lb24pIiBzdHJva2Utd2lkdGg9IjMiLz4KPGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNuZW9uKSIgc3Ryb2tlLXdpZHRoPSI1Ii8+CjxwYXRoIGQ9Ik0zNS41IDE3LjUgMjIuNyAzNC4yaDkuMWwtMy4xIDEyLjQgMTMuMS0xOGgtOS4zeiIgZmlsbD0iI2Y0ZmRmZiIgc3Ryb2tlPSIjZjRmZGZmIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9Ii41Ii8+Cjwvc3ZnPg==">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
-<style id="omid-gamer-theme">
-/* ================= OMID GAMER THEME — neon cyber skin ================= */
+<style id="mk-gamer-theme">
+/* ================= MK GAMER THEME — neon cyber skin ================= */
 :root{
   --og-void:#070813; --og-panel:#0f1330; --og-violet:#8b5cf6; --og-violet-d:#6d28d9;
   --og-cyan:#45e9f7; --og-pink:#ff4fd8; --og-green:#55f4c5; --og-text:#f1f3ff; --og-muted:#9aa5c8;
@@ -10750,8 +10750,8 @@ html.dark-mode .header-title h1::after{content:attr(data-og);position:absolute;l
   background:inherit;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;opacity:0;pointer-events:none;
   animation:ogGlitch 5.5s infinite steps(1)}
 @keyframes ogGlitch{0%,92%,100%{opacity:0;transform:none}93%{opacity:.9;transform:translate(3px,-1px);clip-path:inset(10% 0 55% 0)}95%{opacity:.9;transform:translate(-3px,1px);clip-path:inset(55% 0 12% 0)}97%{opacity:0}}
-html.dark-mode .omid-brand-meta{margin:8px 0 0 !important;font:600 12px var(--og-display) !important;letter-spacing:.2em !important;color:var(--og-muted) !important}
-html.dark-mode .omid-brand-meta span{color:var(--og-pink) !important}
+html.dark-mode .mk-brand-meta{margin:8px 0 0 !important;font:600 12px var(--og-display) !important;letter-spacing:.2em !important;color:var(--og-muted) !important}
+html.dark-mode .mk-brand-meta span{color:var(--og-pink) !important}
 .og-boot{margin-top:8px;font:600 12.5px/1.4 'Courier New',monospace;color:var(--og-cyan);min-height:1.4em;opacity:.9}
 .og-boot::after{content:"▌";margin-left:2px;animation:ogBlink 1s steps(1) infinite}
 @keyframes ogBlink{50%{opacity:0}}
@@ -10839,8 +10839,8 @@ html.dark-mode .modal-close{color:var(--og-pink) !important}
 /* ---------- social dock + footer ---------- */
 html.dark-mode .social-link{background:rgba(15,19,48,.8) !important;border:1px solid rgba(139,92,246,.5) !important;color:#c4b5fd !important;box-shadow:0 0 16px rgba(139,92,246,.22)}
 html.dark-mode .social-link:hover{transform:translateY(-3px) scale(1.06);border-color:var(--og-cyan) !important;color:var(--og-cyan) !important;box-shadow:0 0 26px rgba(69,233,247,.4) !important}
-.omid-brand-footer{font-family:var(--og-display);letter-spacing:.12em;font-size:11px !important;text-transform:uppercase;position:relative;z-index:2}
-html.dark-mode .omid-brand-footer a{color:var(--og-cyan) !important}
+.mk-brand-footer{font-family:var(--og-display);letter-spacing:.12em;font-size:11px !important;text-transform:uppercase;position:relative;z-index:2}
+html.dark-mode .mk-brand-footer a{color:var(--og-cyan) !important}
 
 /* ---------- floating chips ---------- */
 .og-chips{position:fixed;left:18px;bottom:18px;z-index:40;display:flex;flex-direction:column;gap:8px;pointer-events:none}
@@ -10905,7 +10905,7 @@ html.dark-mode .network-cards-container .network-card:hover{transform:translateY
 <div class="header">
 <div class="header-title">
 <h1 id="pageTitle">Loading...</h1>
-<p class="omid-brand-meta">Omid Edge Panel <span aria-hidden="true">•</span> Free For All</p>
+<p class="mk-brand-meta">MK Edge Tunnel <span aria-hidden="true">•</span> Free For All</p>
 </div>
 <div class="header-buttons">
 <button class="btn btn-mode-toggle" id="modeToggleBtn" onclick="toggleUserMode()" type="button">🐣
@@ -11787,19 +11787,10 @@ Sing-box">Enable</label>
 </svg>
 </button>
 <!-- GitHub Link -->
-<a class="social-link" href="https://github.com/omidiran-gaming/Omid-Edge-Panel" rel="noopener noreferrer" target="_blank" title="GitHub">
+<a class="social-link" href="https://github.com/meytiii/mk-edge-tunnel" rel="noopener noreferrer" target="_blank" title="GitHub">
 <svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
 <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385c.6.105.825-.255.825-.57c0-.285-.015-1.23-.015-2.235c-3.015.555-3.795-.735-4.035-1.41c-.135-.345-.72-1.41-1.23-1.695c-.42-.225-1.02-.78-.015-.795c.945-.015 1.62.87 1.845 1.23c1.08 1.815 2.805 1.305 3.495.99c.105-.78.42-1.305.765-1.605c-2.67-.3-5.46-1.335-5.46-5.925c0-1.305.465-2.385 1.23-3.225c-.12-.3-.54-1.53.12-3.18c0 0 1.005-.315 3.3 1.23c.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23c.66 1.65.24 2.88.12 3.18c.765.84 1.23 1.905 1.23 3.225c0 4.605-2.805 5.625-5.475 5.925c.435.375.81 1.095.81 2.22c0 1.605-.015 2.895-.015 3.3c0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12Z" fill="currentColor"></path>
 </svg>
-</a>
-<!-- Telegram Link -->
-<a class="social-link" href="https://t.me/omid_gamingORG" rel="noopener noreferrer" target="_blank" title="Telegram">
-<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12a12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472c-.18 1.898-.962 6.502-1.36 8.627c-.168.9-.499 1.201-.82 1.23c-.696.065-1.225-.46-1.9-.902c-1.056-.693-1.653-1.124-2.678-1.8c-1.185-.78-.417-1.21.258-1.91c.177-.184 3.247-2.977 3.307-3.23c.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345c-.48.33-.913.49-1.302.48c-.428-.008-1.252-.241-1.865-.44c-.752-.245-1.349-.374-1.297-.789c.027-.216.325-.437.893-.663c3.498-1.524 5.83-2.529 6.998-3.014c3.332-1.386 4.025-1.627 4.476-1.635z" fill="currentColor"></path>
-</svg>
-</a>
-<a class="social-link" href="https://www.youtube.com/@omid_Gaming" rel="noopener noreferrer" target="_blank" title="YouTube" aria-label="YouTube">
-<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8ZM9.6 15.6V8.4L15.8 12l-6.2 3.6Z"/></svg>
 </a>
 <div class="social-link social-version" hidden="" id="versionBadge" onclick="openVersionInfoModal()" onkeydown="onVersionBadgeKeydown(event)" role="button" style="display: none;" tabindex="0" title="Current Version">
 <span id="versionValue"></span>
@@ -11825,7 +11816,7 @@ Sing-box">Enable</label>
 <div class="modal-overlay" id="versionInfoModal" onclick="closeVersionInfoModal(event)">
 <div class="modal version-info-modal" onclick="event.stopPropagation()">
 <button class="modal-close" onclick="closeVersionInfoModal()" type="button">×</button>
-<h2 class="version-info-title">🚀 About Omid Edge Panel</h2>
+<h2 class="version-info-title">🚀 About MK Edge Tunnel</h2>
 <div class="version-info-summary state-outdated" id="versionInfoSummary">
 <p class="version-info-line" id="latestVersionInfoText"><strong>Latest version:</strong> <span id="latestVersionInfoValue">v0</span></p>
 <p class="version-info-line" id="currentVersionInfoText"><strong>Current version:</strong> <span id="currentVersionInfoValue">v0</span> <span class="version-state-tip is-outdated" id="currentVersionStateText">Update Available</span></p>
@@ -17780,9 +17771,9 @@ IP range:
 		let pendingSSTLSPreviousValue = null;
 		const LOW_PERF_STORAGE_KEY = 'adminLowPerformanceMode';
 		let performanceRecheckScheduled = false;
-		const WORKER_VERSION_SOURCE_URL = 'https://raw.githubusercontent.com/omidiran-gaming/Omid-Edge-Panel/main/_worker.js';
-		const PAGES_ZIP_DOWNLOAD_URL = 'https://github.com/omidiran-gaming/Omid-Edge-Panel/raw/refs/heads/main/OMID-IRAN-Pages/OMID-IRAN-Pages.zip';
-		const CHANGELOG_RAW_URL = 'https://raw.githubusercontent.com/omidiran-gaming/Omid-Edge-Panel/refs/heads/main/CHANGELOG';
+		const WORKER_VERSION_SOURCE_URL = 'https://raw.githubusercontent.com/meytiii/mk-edge-tunnel/main/_worker.js';
+		const PAGES_ZIP_DOWNLOAD_URL = 'https://github.com/meytiii/mk-edge-tunnel/raw/refs/heads/main/MK-Pages/MK-Pages.zip';
+		const CHANGELOG_RAW_URL = 'https://raw.githubusercontent.com/meytiii/mk-edge-tunnel/refs/heads/main/CHANGELOG';
 		const HTTPS_PROXY_MIN_VERSION = 20260413174651;
 		const TURN_SSTP_PROXY_MIN_VERSION = 20260504172138;
 		const CHAIN_PROXY_MIN_VERSION = 20260506175102;
@@ -19734,7 +19725,7 @@ IP range:
 				renderUI();
 				loadVersionByUUID(currentConfig.UUID);
 				// 设置网页标题
-				document.title = 'Omid Edge Panel | Admin';
+				document.title = 'MK Edge Tunnel | Admin';
 			} catch (error) {
 				updateVersionBadge('');
 				showToast('Failed to load configuration: ' + error.message, 'error');
@@ -19743,7 +19734,7 @@ IP range:
 
 		function renderUI() {
 			// 标题
-			document.getElementById('pageTitle').textContent = 'Omid Edge Panel';
+			document.getElementById('pageTitle').textContent = 'MK Edge Tunnel';
 
 			// 检查 CF 使用情况并显示模块
 			const cfUsageModule = document.getElementById('cfUsageModule');
@@ -21625,7 +21616,7 @@ IP range:
 
 			await saveConfigToServer('config');
 			// 更新网页标题
-			document.title = 'Omid Edge Panel | Admin';
+			document.title = 'MK Edge Tunnel | Admin';
 		}
 
 function getDefaultFinalMaskJSON() {
@@ -29556,9 +29547,9 @@ function getDefaultFinalMaskJSON() {
 
 	</script>
 
-<footer class="omid-brand-footer">Omid Edge Panel <span aria-hidden="true">•</span> Free For All <span aria-hidden="true">•</span> Developed by <a href="https://github.com/omidiran-gaming/Omid-Edge-Panel" target="_blank" rel="noopener noreferrer">OMIDIRAN</a> <span aria-hidden="true">•</span> <a href="https://t.me/omid_gamingORG" target="_blank" rel="noopener noreferrer">Telegram</a> <span aria-hidden="true">•</span> <a href="https://www.youtube.com/@omid_Gaming" target="_blank" rel="noopener noreferrer">YouTube</a></footer>
-<script id="omid-gamer-theme-js">
-/* OMID GAMER THEME — purely cosmetic enhancement layer (no panel logic touched) */
+<footer class="mk-brand-footer">MK Edge Tunnel <span aria-hidden="true">•</span> Free For All <span aria-hidden="true">•</span> Developed by <a href="https://github.com/meytiii/mk-edge-tunnel" target="_blank" rel="noopener noreferrer">MK</a></footer>
+<script id="mk-gamer-theme-js">
+/* MK GAMER THEME — purely cosmetic enhancement layer (no panel logic touched) */
 (function () {
   'use strict';
   try {
@@ -29621,7 +29612,7 @@ function getDefaultFinalMaskJSON() {
       }
 
       /* footer: lives inside the card so it scrolls with the content */
-      var card = doc.querySelector('.card-container'), foot = doc.querySelector('footer.omid-brand-footer');
+      var card = doc.querySelector('.card-container'), foot = doc.querySelector('footer.mk-brand-footer');
       if (card && foot && foot.parentNode !== card) card.appendChild(foot);
 
       /* 3. glitch text mirrors the (asynchronously loaded) title */
@@ -29634,7 +29625,7 @@ function getDefaultFinalMaskJSON() {
       /* 4. ticker strip under the header */
       if (header && !doc.querySelector('.og-ticker')) {
         var items = [
-          '<b>Omid Edge Panel</b>', 'Free for all', '<em>◆</em>', 'Edge-grade routing', '<em>◆</em>', 'ECH ready',
+          '<b>MK Edge Tunnel</b>', 'Free for all', '<em>◆</em>', 'Edge-grade routing', '<em>◆</em>', 'ECH ready',
           '<em>◆</em>', 'FinalMask', '<em>◆</em>', 'Smart subscriptions', '<em>◆</em>', 'Zero downtime', '<em>◆</em>'
         ];
         var html = items.map(function (t) { return '<span>' + t + '</span>'; }).join('');

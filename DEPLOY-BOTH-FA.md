@@ -1,4 +1,4 @@
-# راهنمای انتشار هم‌زمان Omid Edge Panel روی Workers و Pages
+# راهنمای انتشار هم‌زمان MK Edge Tunnel روی Workers و Pages
 
 این بسته دو خروجی جدا دارد؛ فایل‌های اصلی برنامه دست‌نخورده‌اند و فقط بستهٔ مخصوص Pages از فایل تنظیمات اشتباه Worker جدا شده است.
 
@@ -15,10 +15,10 @@
 یا وارد پوشهٔ `Pages-Deploy` شو و دستور زیر را اجرا کن:
 
 ```powershell
-npx wrangler pages deploy . --project-name omidiran35-bwv
+npx wrangler pages deploy . --project-name mk-edge-tunnel
 ```
 
-نام `omidiran35-bwv` از آدرس Pages پیش‌فرض داخل سورس (`omidiran35-bwv.pages.dev`) برداشته شده است. اگر نام پروژهٔ فعلی Pages در داشبورد متفاوت است، همان نام دقیق را در دستور قرار بده.
+نام `mk-edge-tunnel` از آدرس Pages پیش‌فرض داخل سورس (`mk-edge-tunnel.pages.dev`) برداشته شده است. اگر نام پروژهٔ فعلی Pages در داشبورد متفاوت است، همان نام دقیق را در دستور قرار بده.
 
 **مهم:** دستور Pages باید از داخل `Pages-Deploy` اجرا شود؛ فایل `wrangler.toml` ریشه، مخصوص Worker است و نباید در پوشهٔ خروجی Pages قرار بگیرد.
 
@@ -49,7 +49,7 @@ npx wrangler deploy --config .\wrangler.toml
 فایل ریشهٔ `wrangler.toml` عمداً تنظیم Worker را حفظ کرده است:
 
 ```toml
-name = "omid-edge-panel"
+name = "mk-edge-tunnel"
 main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
@@ -68,12 +68,12 @@ keep_vars = true
 - Worker: Settings → Bindings → KV Namespace، و Settings → Variables and Secrets.
 - Pages: Settings → Functions → KV namespace bindings، و Settings → Variables and Secrets.
 
-اگر Pages را با نامی غیر از `omidiran35-bwv` ساخته‌ای، در Worker متغیر `PAGES_URL` را هم به آدرس واقعی Pages تغییر بده؛ مثلاً `https://YOUR-PROJECT.pages.dev`.
+اگر Pages را با نامی غیر از `mk-edge-tunnel` ساخته‌ای، در Worker متغیر `PAGES_URL` را هم به آدرس واقعی Pages تغییر بده؛ مثلاً `https://YOUR-PROJECT.pages.dev`.
 
 ## نکات
 
 - این دو Deploy مستقل‌اند؛ اجرای یکی جای دیگری را به‌روزرسانی نمی‌کند.
 - Pages به‌صورت خودکار binding استاتیک `ASSETS` را برای `_worker.js` فراهم می‌کند.
-- Worker مستقل به‌صورت پیش‌فرض `PAGES_URL` را به `https://omidiran35-bwv.pages.dev` ارجاع می‌دهد.
+- Worker مستقل به‌صورت پیش‌فرض `PAGES_URL` را به `https://mk-edge-tunnel.pages.dev` ارجاع می‌دهد.
 - رمز `ADMIN`، توکن‌ها و اطلاعات محرمانه را داخل فایل‌های عمومی پروژه یا متغیرهای متنی داخل کد قرار نده.
 - انتشار واقعی از داخل این محیط انجام نشده؛ این بسته برای انتشار از حساب Cloudflare خودت آماده شده است.

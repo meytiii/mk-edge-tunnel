@@ -1,15 +1,15 @@
-# Omid Edge Panel — Official EdgeTunnel Core Sync (2026-12-09)
+# MK Edge Tunnel — Official EdgeTunnel Core Sync (2026-12-09)
 
 - Synced the Worker core with official EdgeTunnel release `2.1.20261124194656` (2026-11-24 19:46:56).
 - Added the official Telegram proxy bridge handler and its `/api/v1/session`, `/api/v1/ws`, and `/?bridge=...` routes.
 - Added XHTTP connection reuse (`xmux`) with the upstream default parameters; it remains disabled by default.
 - Added migration for existing KV configurations so existing settings and FinalMask profiles are preserved.
 - Added dashboard controls for enabling XHTTP connection reuse and editing all six `xmux` parameters.
-- Preserved Omid Edge Panel branding, login/auth routing, bundled frontend pages, OMID-IRAN subscription naming, and FinalMask configuration.
+- Preserved MK Edge Tunnel branding, login/auth routing, bundled frontend pages, MK subscription naming, and FinalMask configuration.
 
 ---
 
-# Omid Edge Panel — Graphical UI Refresh (2026-10-16)
+# MK Edge Tunnel — Graphical UI Refresh (2026-10-16)
 
 - Updated the root landing page to the latest gaming-inspired platform design.
 - Updated the Persian login page and both configuration-error pages with the shared neon/HUD visual system.
@@ -17,47 +17,47 @@
 - Synchronized the HTML assets with the bundled pages embedded in `_worker.js` for standalone Worker deployments.
 - Backend routing and API handler logic were left unchanged by this UI refresh.
 
-# Omid Edge Panel — Platform Ecosystem Landing Page (2026-10-16)
+# MK Edge Tunnel — Platform Ecosystem Landing Page (2026-10-16)
 
 - Rebuilt the root landing page with a platform-first layout and a single primary panel-entry button.
-- Added distinct sections for Cloudflare Workers, Cloudflare Pages, GitHub, GitHub Actions, Telegram, and YouTube.
+- Added distinct sections for Cloudflare Workers, Cloudflare Pages, GitHub, and GitHub Actions.
 - Preserved existing Worker routes and backend behavior while updating only the landing-page HTML.
 
-# Omid Edge Panel — Login Session Compatibility Fix (2026-10-16)
+# MK Edge Tunnel — Login Session Compatibility Fix (2026-10-16)
 
 - Made the `auth` cookie derivation consistent across login and admin requests; it no longer depends on the User-Agent string.
 - This fixes a possible login-success / redirect-back-to-login loop when the User-Agent differs between requests.
 
-# Omid Edge Panel — Standalone Worker UI Fix (2026-10-16)
+# MK Edge Tunnel — Standalone Worker UI Fix (2026-10-16)
 
-- Changed the standalone Worker frontend fallback from the original upstream Pages site to the branded `omidiran35-bwv.pages.dev` deployment.
+- Changed the standalone Worker frontend fallback from the original upstream Pages site to the branded `mk-edge-tunnel.pages.dev` deployment.
 - Ignores a stale `PAGES_URL` value that points directly to `edt-pages.github.io`, while retaining support for an explicitly configured custom Pages frontend.
 
-- Added a branded neon OMID-IRAN favicon to the landing page, admin dashboard, login, and configuration pages.
+- Added a branded neon MK favicon to the landing page, admin dashboard, login, and configuration pages.
 - Network information cards now resolve flags from full country names as well as ISO country codes.
-# Omid Edge Panel — Config naming update (2026-10-15)
+# MK Edge Tunnel — Config naming update (2026-10-15)
 
-- Branded generated ordinary links as `🟢 OMID-IRAN | ALL NN`, ECH links as `🔵 OMID-IRAN | MCI-TCI NN`, and FinalMask + Cipher Suites links as `🟡 OMID-IRAN | MTN-RTL NN`. Each group has its own two-digit sequence.
+- Branded generated ordinary links as `🟢 MK | ALL NN`, ECH links as `🔵 MK | MCI-TCI NN`, and FinalMask + Cipher Suites links as `🟡 MK | MTN-RTL NN`. Each group has its own two-digit sequence.
 - FinalMask + Cipher Suites links use the `fp=unsafe` fingerprint.
 
 ---
 
-# Omid Edge Panel — Maintenance Update (2026-10-15)
+# MK Edge Tunnel — Maintenance Update (2026-10-15)
 
 - Translated the upstream Changelog entries into English while preserving version numbers and source links.
 - Replaced the CARTO basemap that returned API-key errors with OpenStreetMap tiles and visible attribution.
 
 ---
 
-Omid Edge Panel maintenance update (2026-10-15): translated full upstream changelog entries into English and replaced the API-key-restricted map tiles with public OpenStreetMap tiles.
-## OmidIR Branding Edition - 2026-10-14
+MK Edge Tunnel maintenance update (2026-10-15): translated full upstream changelog entries into English and replaced the API-key-restricted map tiles with public OpenStreetMap tiles.
+## MK Branding Edition - 2026-10-14
 
 ### Branding
 
-- Applied Omid Edge Panel / OmidIR visual branding and the “Free For All” tagline.
+- Applied MK Edge Tunnel / MK visual branding and the “Free For All” tagline.
 - Added branded login, admin, and configuration-error page footers.
-- Set the default subscription name to `OMID-IRAN`.
-- Added the OMIDIRAN GitHub, Telegram, and YouTube links.
+- Set the default subscription name to `MK`.
+- Added the MK GitHub repository link.
 - Introduced a navy-and-purple glass-style theme with a dark first-visit default.
 - Preserved the upstream LICENSE, source attribution, protocol identifiers, and operational service endpoints.
 
@@ -331,7 +331,7 @@ Omid Edge Panel maintenance update (2026-10-15): translated full upstream change
 
 - Completely rewrote the project architecture and added a web frontend. [Frontend source](https://github.com/EDT-Pages/EDT-Pages.github.io)
 [Stage 12 — Ultra Premium Home]
-- Replaced the plain nginx welcome page with the English OMID EDGE PANEL landing page.
+- Replaced the plain nginx welcome page with the English MK EDGE TUNNEL landing page.
 - Added responsive Ultra Premium visuals, animated edge-core illustration, feature cards, About section, and GitHub/Panel/Telegram entry points.
 - Root Worker route handles ordinary GET/HEAD requests at `/` only and explicitly skips WebSocket upgrades; existing non-root routing remains unchanged.
 ## 2026-10-15 - Network location lookup fix
